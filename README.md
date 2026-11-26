@@ -14,4 +14,4 @@ My C Programming Practice Codes.
 C Programming
 
 ## Author
-Shruti
+Shruti Andhale
